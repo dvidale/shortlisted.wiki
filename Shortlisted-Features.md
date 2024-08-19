@@ -5,7 +5,7 @@
 * Users will be able to delete gigs from their calendar very easily should plans change.
 
 ## 2. Connections
-* Users will be able to create their own circle of their peers to refer for jobs by creating connections. Connections are created by inviting or being invited to connect with someone via a unique link or code sent via email or text message. Creating a connection also includes the ability to note how you and the other person are connected. This information will live on the other person's profile for historical reference.
+* Users will be able to create their own circle of their peers to refer for jobs by creating connections. Connections are created by inviting or being invited to connect with someone via a unique link shared via email. Creating a connection also includes the ability to note how you and the other person are connected. This information will live on the other person's profile for historical reference.
 ## 3. Posts
 * Posts when booked, when available
 ## 4. Search your connections
