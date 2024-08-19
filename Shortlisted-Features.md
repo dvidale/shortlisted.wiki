@@ -5,26 +5,25 @@
 * Users will have the ability to delete the shortlist as needed.
 
 
-## 2. Availability Calendar
+## 2. Comments
+* Users will be able to create comments on a job opportunity when it is shared with them or when they share it with someone. 
+* Users will be able to read the comments as a thread that can only be seen by the two users connected by the share.
+* Users can edit their comments on the thread at any time.
+* Users can delete their comments on a thread at any time.
+
+
+## 3. Availability Calendar
 * Users will be able to easily add jobs they've booked to a calendar so they can be shortlisted for notifications about jobs compatible with their availability and industry categories of work.
 * Users will be able to view their own calendar from their profile as well as their circle's next availability from their peer's profiles.
 * Users will be able to update their availability at will to keep communicating their availability as effortless as possible.
 * Users will be able to delete gigs from their calendar very easily should plans change.
 
 
-
-## 3. Connections
+## 4. Connections
 * Users will be able to create their own circle of their peers to refer for jobs by creating connections. Connections are created by inviting or being invited to connect with someone via a unique link shared via email. Users will have the ability to categorize how they are professionally associated with the new connection for future reference and updating.
 * Users will be able to view their associations with users in a section on that user's profile.
 * Users will be able to update or add to their information about their association with their connection to document meaningful events, such as a successful referral or opportunity to work directly together.
 * Users will able to delete their connections with other users if the connection is no longer meaningful.
-
-
-## 4. Comments
-* Users will be able to create comments on a job opportunity when it is shared with them or when they share it with someone. 
-* Users will be able to read the comments as a thread that can only be seen by the two users connected by the share.
-* Users can edit their comments on the thread at any time.
-* Users can delete their comments on a thread at any time.
 
 ## Bonus Feature #1 - Peer Endorsements
 ## Bonus Feature #2 - Automated Availability Notifications
