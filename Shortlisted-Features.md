@@ -26,4 +26,8 @@
 * Users will able to delete their connections with other users if the connection is no longer meaningful.
 
 ## Bonus Feature #1 - Peer Endorsements
+* Users will be able to leave testimonials for their peers to share about their experience working with them.
+* Endorsements could factor into higher rankings in shortlist searches.
+
 ## Bonus Feature #2 - Automated Availability Notifications
+* Users will be able to set up the ability to receive notifications when a peer will become available soon.
