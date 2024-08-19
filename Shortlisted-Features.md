@@ -5,11 +5,22 @@
 * Users will be able to delete gigs from their calendar very easily should plans change.
 
 ## 2. Connections
-* Users will be able to create their own circle of their peers to refer for jobs by creating connections. Connections are created by inviting or being invited to connect with someone via a unique link shared via email. Creating a connection also includes the ability to note how you and the other person are connected. This information will live on the other person's profile for historical reference.
-## 3. Posts
-* Posts when booked, when available
-## 4. Search your connections
+* Users will be able to create their own circle of their peers to refer for jobs by creating connections. Connections are created by inviting or being invited to connect with someone via a unique link shared via email. Users will have the ability to categorize how they are professionally associated with the new connection for future reference and updating.
+* Users will be able to view their associations with users in a section on that user's profile.
+* Users will be able to update or add to their information about their association with their connection to document meaningful events, such as a successful referral or opportunity to work directly together.
+* Users will able to delete their connections with other users if the connection is no longer meaningful.
 
+## 3. Shortlists
+* Users will be able to create shortlists of professionals in their circle by performing a search of their circle based on the parameters of job opportunities.
+* Users will be able to save the shortlist to their profile with a title and description of the job opportunity for reference as they share the opportunity with each person and determine the best referral.
+* Users will be able to edit the shortlist by removing or adding prospects to the list.
+* Users will have the ability to delete the shortlist as needed.
 
-## Bonus Feature #1 - Automated Availability Notification
-## Bonus Feature #2 - Messaging
+## 4. Comments
+* Users will be able to create comments on a job opportunity when it is shared with them or when they share it with someone. 
+* Users will be able to read the comments as a thread that can only be seen by the two users connected by the share.
+* Users can edit their comments on the thread at any time.
+* Users can delete their comments on a thread at any time.
+
+## Bonus Feature #1 - Peer Endorsements
+## Bonus Feature #2 - Automated Availability Notifications
