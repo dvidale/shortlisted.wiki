@@ -1,0 +1,1 @@
+This wiki contains documentation to help you understand the inner workings of Shortlisted, a closed circle direct referral network for TV & Film Editors and Assistant Editors.
