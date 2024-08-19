@@ -8,7 +8,7 @@
 ## 2. Availability Calendar
 * Users will be able to easily add jobs they've booked to a calendar so they can be shortlisted for notifications about jobs compatible with their availability and industry categories of work.
 * Users will be able to view their own calendar from their profile as well as their circle's next availability from their peer's profiles.
-* Users will be able to update their availability at will to keep their calendar as accurate as possible.
+* Users will be able to update their availability at will to keep communicating their availability as effortless as possible.
 * Users will be able to delete gigs from their calendar very easily should plans change.
 
 
