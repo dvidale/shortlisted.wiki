@@ -1,5 +1,5 @@
 ## 1. Shortlists
-* Users will be able to create shortlists of professionals in their circle by performing a search of their circle based on the parameters of job opportunities.
+* Users will be able to create shortlists of editors and/or assistant editors in their circle by performing a search of their circle based on the parameters of job opportunities.
 * Users will be able to save the shortlist to their profile with a title and description of the job opportunity for reference as they share the opportunity with each person and determine the best referral.
 * Users will be able to edit the shortlist by removing or adding prospects to the list.
 * Users will have the ability to delete the shortlist as needed.
