@@ -27,7 +27,9 @@
 
 ## Bonus Feature #1 - Peer Endorsements
 * Users will be able to leave testimonials for their peers to share about their experience working with them.
-* Endorsements could factor into higher rankings in shortlist searches.
+* Users will be able to view endorsements on each other's profiles.
+* Users will be able to edit endorsements they have posted.
+* User will be able to delete endorsements they have posted.
 
 ## Bonus Feature #2 - Ranked Searches
 * Users will be able view search results with special ranking for number of endorsements and other attributes.
