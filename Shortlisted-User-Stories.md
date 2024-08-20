@@ -84,6 +84,9 @@
     * When I'm on the `/shortlists/:id/users/:id/comments` page:
         * I can view the two most recently posted comments from myself and the specific member
         * So that I can read and interact with the thoughts of the member
+
+### Editing Comments
+
 * As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment.
     * When I'm on the `/shortlists/:id/users/:id/comments` page:
         * I can click "Edit" to make permanent changes to comments that I have posted
