@@ -29,5 +29,5 @@
 * Users will be able to leave testimonials for their peers to share about their experience working with them.
 * Endorsements could factor into higher rankings in shortlist searches.
 
-## Bonus Feature #2 - Automated Availability Notifications
-* Users will be able to set up the ability to receive notifications when a peer will become available soon.
+## Bonus Feature #2 - Ranked Searches
+* Users will be able view search results with special ranking for number of endorsements and other attributes.
