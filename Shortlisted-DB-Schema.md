@@ -1,3 +1,3 @@
 ## Shortlisted DB Schema
 
-![Shortlisted_db_schema_v2](https://github.com/user-attachments/assets/85f2a28e-bb65-41cd-8eed-565b138fd01c)
+![Shortlisted_db_schema_v3](https://github.com/user-attachments/assets/e49229ce-9e57-4743-a092-dead603ddffa)
