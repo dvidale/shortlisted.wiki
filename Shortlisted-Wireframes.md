@@ -1,6 +1,6 @@
 ## Splash Page
 
-![shortlisted_001_homepage_v1](https://github.com/user-attachments/assets/be78e158-027b-410a-ba16-70fa9d08e25e)
+![shortlisted_001_homepage_v1](https://github.com/user-attachments/assets/372c2b53-6b8e-467e-be20-df7f7ca081c6)
 
 ## Comments Page
 
