@@ -309,6 +309,14 @@ Error Response: HTTP Status 400
 ]
 ```
 
+- Error Response: HTTP Status 500
+
+```python
+    {
+        'error': 'There was an error deleting the shortlist'}
+    }
+```
+
 
 ### Delete a Referral from a Shortlist
 
@@ -321,6 +329,14 @@ Error Response: HTTP Status 400
 {
  "message": "Shortlist member deleted successfully"
 }
+```
+
+- Error Response: HTTP Status 500
+
+```python
+    {
+        'error': 'There was an error deleting the referral'}
+    }
 ```
 
 # Comments
@@ -442,4 +458,12 @@ Error Response: HTTP Status 400
 {
  'target_thread': INT
 }
+```
+
+- Error Response: HTTP Status 500
+
+```python
+    {
+        'error': 'There was an error deleting the comment'}
+    }
 ```
